@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodically check motionEye video storage
+
+[Timer]
+OnBootSec=5min
+OnUnitActiveSec=10min
+AccuracySec=1min
+Unit=motioneye-video-guard.service
+
+[Install]
+WantedBy=timers.target
